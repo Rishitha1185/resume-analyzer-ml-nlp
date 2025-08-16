@@ -1,0 +1,1 @@
+Worked on NLP, deep learning, neural networks, transformers, text classification, computer vision, PyTorch, TensorFlow, and MLOps practices. Fine-tuned models and optimized inference.

@@ -1,0 +1,1 @@
+Experienced in Python, Pandas, NumPy, scikit-learn, data cleaning, feature engineering, model evaluation, and visualization using Matplotlib/Seaborn. Built predictive models and performed EDA.

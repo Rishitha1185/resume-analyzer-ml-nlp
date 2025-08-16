@@ -1,0 +1,1 @@
+Developed responsive web apps using HTML, CSS, JavaScript, React, Node.js, Express, REST APIs, authentication, and MongoDB. Implemented routing, components, and state management.
